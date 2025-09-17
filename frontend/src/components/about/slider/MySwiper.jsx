@@ -1,0 +1,82 @@
+import { Swiper, SwiperSlide } from "swiper/react";
+import { A11y, Navigation, Pagination } from "swiper/modules";
+import EffectCarousel from "./effect-carousel.esm.js";
+import Image from "../../../assets/images/about/slide1.png";
+import Image2 from "../../../assets/images/about/slide2.png";
+import Image3 from "../../../assets/images/about/slide3.png";
+import Image4 from "../../../assets/images/about/slide4.png";
+import Image5 from "../../../assets/images/about/slide5.png";
+
+import "swiper/css";
+import "swiper/css/a11y";
+import "./effect-carousel.css";
+import "./MySwiper.css";
+
+export default function MySwiper() {
+  const swiperParameters = {
+    loop: true,
+    breakpoints: {
+      300: {
+        slidesPerView: 1, // Show only 1 slide below 650px
+        centeredSlides: false, // Adjust centering if needed
+      },
+      650: {
+        initialSlide: 1,
+        slidesPerView: 2.6, // Your current setting for larger screens
+        centeredSlides: true,
+      },
+      // You can add more breakpoints for larger screens if needed
+    },
+    effect: "carousel",
+    centeredSlides: true,
+    modules: [A11y, Navigation, Pagination, EffectCarousel],
+    // slidesPerView: 2.6,
+    navigation: { enabled: true },
+    pagination: { clickable: true, enabled: true },
+  };
+  return (
+    <div className="relative ">
+      <Swiper {...swiperParameters}>
+        <SwiperSlide className="swiper-slide-cf25">
+          <div className="swiper-slide-bg-image swiper-slide-bg-image-c61b swiper-carousel-animate-opacity">
+            <img src={Image2} className="w-full h-full" />
+          </div>
+        </SwiperSlide>
+
+        <SwiperSlide className="swiper-slide-cf25">
+          <div className="swiper-slide-bg-image swiper-slide-bg-image-c61b swiper-carousel-animate-opacity">
+            <img src={Image} className="w-full h-full" />
+          </div>
+        </SwiperSlide>
+
+        <SwiperSlide className="swiper-slide-cf25">
+          <div className="swiper-slide-bg-image swiper-slide-bg-image-c61b swiper-carousel-animate-opacity">
+            <img src={Image3} className="w-full h-full" />
+          </div>
+        </SwiperSlide>
+
+        <SwiperSlide className="swiper-slide-cf25">
+          <div className="swiper-slide-bg-image swiper-slide-bg-image-c61b swiper-carousel-animate-opacity">
+            <img src={Image4} className="w-full h-full" />
+          </div>
+        </SwiperSlide>
+
+        <SwiperSlide className="swiper-slide-cf25">
+          <div className="swiper-slide-bg-image swiper-slide-bg-image-c61b swiper-carousel-animate-opacity">
+            <img src={Image5} className="w-full h-full" />
+          </div>
+        </SwiperSlide>
+        <SwiperSlide className="swiper-slide-cf25">
+          <div className="swiper-slide-bg-image swiper-slide-bg-image-c61b swiper-carousel-animate-opacity">
+            <img src={Image5} className="w-full h-full" />
+          </div>
+        </SwiperSlide>
+        <SwiperSlide className="swiper-slide-cf25">
+          <div className="swiper-slide-bg-image swiper-slide-bg-image-c61b swiper-carousel-animate-opacity">
+            <img src={Image5} className="w-full h-full" />
+          </div>
+        </SwiperSlide>
+      </Swiper>
+    </div>
+  );
+}

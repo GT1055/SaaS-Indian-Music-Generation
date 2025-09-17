@@ -1,0 +1,99 @@
+
+
+
+* {
+  font-family: " Montserrat", " sans-serif";
+  line-height: normal;
+  font-weight:normal;
+}
+
+body {
+  font-family: Metropolis;
+  h1 {
+    font-size: 128px;
+    letter-spacing: -2px;
+    color: #808080;
+    font-weight: 800;
+    line-height: normal;
+    letter-spacing: 3.84px;
+    font-family: Montserrat;
+    
+
+  } 
+  h2 {
+    font-size: 40px;
+    color: #2B2B2B;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 1.2px;
+    font-family: Montserrat;
+  }
+  h3 {
+   
+    font-size: 34px;
+font-style: normal;
+font-weight: 600;
+color: #808080;
+font-family: Metropolis;
+
+  }
+
+  h4 {
+    font-size: 32px;
+    font-family: Montserrat;
+    color: #210B32;
+    font-weight: 700;
+  }
+  .large {
+    font-size: 18px;
+  }
+  p {
+    font-size: 18px;
+    color: #808080;
+    font-weight: 500;
+    font-family: Metropolis;
+    line-height: 18px;
+  }
+  span{
+    font-family: Metropolis;
+  
+  
+  }
+  .medium {
+    font-size: 14px;
+  }
+  .small {
+    font-size: 12px;
+  }
+  a{
+    font-family: Metropolis;
+    font-weight: 600;
+  }
+}
+
+.small-title{
+ color: #210B32;
+font-family: Montserrat;
+font-size: 24px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+}
+
+.font-Metropolis{
+  font-family: Metropolis!important;
+}
+
+
+
+
+@media screen and (max-width:1024px) {
+  body h4{
+    font-size: 30px;
+  }
+}
+@media screen and (max-width:767px) {
+  body h4{
+    font-size: 24px;
+  }
+}

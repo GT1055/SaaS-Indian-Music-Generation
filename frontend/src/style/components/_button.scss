@@ -1,0 +1,86 @@
+button {
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px 0px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease-in;
+  padding: 8px;
+  display: flex;
+  flex-direction: row-reverse;
+  
+  justify-content: center;
+  align-items: center;
+  .rotate-360 {
+    animation: rotateAnimation 2s linear infinite;
+  }
+
+  &.btn-primary {
+    color: #fff;
+    background: var(--main-Color, #C1018C);
+    box-shadow: 4px 4px 15px 0px rgba(0, 0, 0, 0.20);
+    
+    span{
+      font-family: Metropolis;
+      font-weight: 600;
+    }
+  }
+  
+
+  &.btn-secondary {
+    color: #2B2B2B;
+    font-family: Metropolis;
+    background: #E7E7E7;
+// box-shadow: 4px 4px 15px 0px rgba(0, 0, 0, 0.20);
+    span{
+      font-family: Metropolis;
+      font-weight: 600;
+    }
+  }
+  &:disabled {
+    cursor: not-allowed;
+  }
+
+  @keyframes rotateAnimation {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
+
+@mixin common-sign-button{
+  color: #C1018C;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 112px;
+height: 42px;
+font-family: Metropolis;
+font-size: 17px;
+font-weight: 600;
+}
+.sign-border-btn{
+@include common-sign-button();
+position: relative;
+box-shadow: none;
+
+}
+.sign-border-btn::before{
+  content: '';
+  position: absolute;
+  width: 26px;
+height: 3px;
+background: #C1018C;
+bottom: 0;
+left:auto;
+}
+.sign-shadow-btn{
+  @include common-sign-button();
+  border-radius: 58.79px;
+background: #FFF;
+box-shadow: 4px 4px 15px 0px rgba(0, 0, 0, 0.20);
+}

@@ -1,0 +1,63 @@
+.admin-table{
+    :where(.css-dev-only-do-not-override-ccdg5a).ant-table-wrapper .ant-table-thead >tr>th {
+        // background-color: #FF74D9;
+        background: rgba(255, 116, 217, 0.1);
+        color: #C1018C;
+        font-size: 14px;
+        font-weight: 600;
+        font-family:Metropolis;
+    }
+    .ant-table-cell{
+color: #808080;
+font-family: Metropolis;
+font-size: 13px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+    }
+    :where(.css-dev-only-do-not-override-ccdg5a).ant-table-wrapper .ant-table-pagination.ant-pagination{
+       
+        position: absolute;
+        right: 0px;
+        bottom: -80px;
+    }
+    :where(.css-dev-only-do-not-override-ccdg5a).ant-pagination .ant-pagination-item-active{
+        background-color: #C1018C;
+        color: #FFF!important;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        a{
+            color: #FFF!important;   
+        }
+    }
+    .ant-pagination-next, .ant-pagination-prev,  .ant-pagination-item{
+        border-radius: 4px;
+        border: 1px solid #E7E7E7; 
+        background-color: #FFF;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        .ant-pagination-item-link{
+        color: #2B2B2B;
+        font-family: Metropolis;
+        font-size: 14px;
+       }
+    }
+}
+.user-profile-table {
+    :where(.css-dev-only-do-not-override-ccdg5a).ant-table-wrapper .ant-table-pagination.ant-pagination{
+       
+        display: none;
+    }
+}
+@media screen and (max-width:1000px) {
+    .ant-table-content{
+        overflow: scroll;
+    }
+    .ant-table-cell{
+            min-width: 150px;
+    }
+    
+}

@@ -1,0 +1,55 @@
+
+
+ 
+  // the abnner produce heading 
+  .produce{
+    text-shadow: 0px 4px 11px rgba(0, 0, 0, 0.15);
+   
+  }
+  .hero-image-card{
+
+border-radius: 8.214px;
+box-shadow: 8.214px 8.214px 2.19px 0px rgba(0, 0, 0, 0.25);
+
+  }
+
+.shadow-music{
+  box-shadow: 0px 0px 15.947px 0px rgba(0, 0, 0, 0.10);
+}
+.slick-dots{
+  display: none!important;
+}
+// slick track 
+.slick-track {
+  display: flex;
+  gap: 15px;
+  justify-content: start;
+  margin: 0;
+}
+
+// respnsive 
+.slick-list{
+  margin-inline: auto;
+
+}
+
+@media screen and (max-width:1024px) {
+  .slick-list{
+    width: 850px;
+  }
+}
+@media screen and (max-width:900px) {
+  .slick-list{
+    width: 700px;
+  }
+}
+@media screen and (max-width:700px) {
+  .slick-list{
+    width: 500px;
+  }
+}
+@media screen and (max-width:480px) {
+  .slick-list{
+    width: 250px;
+  }
+}

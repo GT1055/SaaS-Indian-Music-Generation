@@ -1,0 +1,21 @@
+// Light Mode Style
+[data-theme="light"] {
+  --bg-color: #FFFFFF;
+  --text-color: #808080;
+  --light-gray: #F4F4F4;
+  --dark-gray: #E7E7E7;
+  --pink:#C1018C;
+  --black-gray:#2B2B2B;
+  --dark-blue:#200A31;
+}
+
+/* Dark mode styles */
+[data-theme="dark"] {
+  --bg-color: #FFFFFF;
+  --text-color: #808080;
+  --light-gray: #F4F4F4;
+  --dark-gray: #E7E7E7;
+  --pink:#C1018C;
+  --black-gray:#2B2B2B;
+  --dark-blue:#200A31;
+}

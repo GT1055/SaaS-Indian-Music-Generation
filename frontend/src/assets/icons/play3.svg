@@ -1,0 +1,23 @@
+<svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="gravity-ui:play-fill" clip-path="url(#clip0_2_1498)">
+<g id="Group">
+<g id="Clip path group">
+<mask id="mask0_2_1498" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="21" height="21">
+<g id="gravityUiPlayFill0">
+<path id="Vector" d="M0.198242 0.460815H20.7085V20.9711H0.198242V0.460815Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask0_2_1498)">
+<g id="Group_2">
+<path id="Vector_2" fill-rule="evenodd" clip-rule="evenodd" d="M17.6674 13.3339C19.8018 12.1007 19.8018 9.01904 17.6674 7.78457L6.76492 1.48151C4.62929 0.247044 1.95654 1.78916 1.95654 4.2568V16.8629C1.95654 19.3306 4.62929 20.8727 6.76492 19.637L17.6674 13.3339Z" fill="#C1018C"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_2_1498">
+<rect width="20.5103" height="20.5103" fill="white" transform="translate(0.198242 0.460815)"/>
+</clipPath>
+</defs>
+</svg>

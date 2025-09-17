@@ -1,0 +1,149 @@
+/** Swiper styles **/
+
+.swiper {
+  user-select: none;
+  box-sizing: border-box;
+  overflow: hidden;
+  width:100%;
+  height: 350px;
+  padding: 0px 0px;
+  position: relative;
+  z-index: 5;
+}
+
+.swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 300px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.swiper-slide-bg-image {
+  position: absolute;
+  left: 0%;
+  top: 0%;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.swiper-slide-content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+}
+
+.swiper-slide-cf25 {
+  background-color: rgba(0, 0, 0, 1);
+  border-radius: 8px;
+  position: relative;
+  border-radius: 15px;
+}
+
+.swiper-slide-cf25 .play-btn {
+  position: absolute;
+  z-index: 10;
+  top: 45%;
+  left: 45%;
+}
+
+.swiper-slide-bg-image-c61b {
+  object-fit: cover;
+  border-radius: inherit;
+}
+.swiper-slide-content-64d1 {
+  align-items: center;
+  justify-content: flex-end;
+  flex-direction: column;
+  padding: 24px 24px;
+  gap: 0px;
+}
+.swiper-slide-text-a9ae {
+  color: rgba(255, 255, 255, 1);
+  text-align: center;
+  font-size: 24px;
+  line-height: 1.5;
+  font-weight: bold;
+}
+.swiper-button-prev {
+  color:#808080 ;
+  padding: 14px;
+ border: 1px solid #808080;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 100%;
+  position: absolute;
+  right: 10px;
+  bottom: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  
+}
+
+.swiper-button-next {
+  
+  color: #808080;
+  padding: 14px;
+ border: 1px solid #808080;
+ width: 2.5rem;
+ height: 2.5rem;
+  border-radius: 100%;
+  position: absolute;
+  right: 58px;
+  bottom: 2px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+@media (min-width: 768px) {
+  .swiper {
+    width: 100%;
+    height: 350px;
+    padding: 0px 0px;
+   
+  }
+
+
+  .swiper-slide {
+    width: 413px;
+    height: 300px;
+  }
+}
+
+.swiper-slide.swiper-slide-cf25.swiper-slide-visible.swiper-slide-fully-visible.swiper-slide-active {
+ 
+  position: relative;
+  .slide-content{
+    display: block;
+  }
+}
+
+.slide-content{
+  border-radius: 13.807px;
+background: rgba(255, 255, 255, 0.80);
+backdrop-filter: blur(9.747612953186035px);
+width: 168px;
+height: 270px;
+display: none;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #C1018C!important;
+ 
+}
+.swiper-pagination-bullet{
+  width: 12px!important;
+  height: 12px!important;
+}

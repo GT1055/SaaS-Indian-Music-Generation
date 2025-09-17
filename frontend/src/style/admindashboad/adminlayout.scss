@@ -1,0 +1,79 @@
+.admin-dashboard{
+    .left-sidebar {
+        position: fixed;
+        top: 88px;
+        bottom: 0;
+        // min-height: 100vh;
+         /* Fixed width for both sidebars */
+        background-color: #F4F4F4;
+        border-radius: 20px;
+        padding: 15px;  /* Example background color */
+      }
+      
+      .left-sidebar {
+        left: 10px;
+        width: 200px; /* Positioned on the left */
+      }
+      
+      
+      
+      .main-section {
+        margin-left: calc(210px + 15px); /* Account for left sidebar + optional gap */
+         /* Account for right sidebar + optional gap */
+        // background-color: #F4F4F4; 
+        min-height: 100vh; /* Ensure full height */
+        border-radius: 20px;
+        padding: 15px;
+        margin-top: 88px;
+       
+        margin-right: 10px;
+         
+      }
+     
+}
+@media screen and (max-width:1200px) {
+  .admin-dashboard{
+    .main-section {
+      margin-left: 2rem!important;
+      margin-top: 88px;
+      margin-right: 2rem;
+    }
+     
+    .left-sidebar {
+      display: none;
+    }
+  }
+ 
+}
+@media screen and (max-width:767px) {
+  .admin-dashboard{
+    .main-section {
+      margin-left: 1rem!important;/* Account for left sidebar + optional gap */
+      margin-right: 1rem!important; /* Account for right sidebar + optional gap */
+    }
+    
+    .navbar{
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+  }
+  
+
+}
+@media screen and (max-width:650px) {
+  
+  .admin-dashboard{
+    .main-section {
+      margin-left: 0.5rem!important; /* Account for left sidebar + optional gap */
+      margin-right: 0.5rem!important;
+      margin-top: 60px; /* Account for right sidebar + optional gap */
+    }
+  }
+  
+  .navbar{
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+  
+
+}
